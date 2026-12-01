@@ -14,20 +14,20 @@
     <rect class='card' x='2' y='2' width='396' height='210'/>
     
     <text class='label' x='24' y='32'>LAST 12 MONTHS</text>
-    <text class='number' x='24' y='76'>146</text>
+    <text class='number' x='24' y='76'>182</text>
     <text class='subtext' x='24' y='96'>contributions</text>
     
     <!-- Stats Grid -->
     <g transform='translate(24, 126)'>
-      <text class='stat-val' x='0' y='0'>142 <tspan class='stat-label'>commits</tspan></text>
-      <text class='stat-val' x='170' y='0'>3 <tspan class='stat-label'>pull requests</tspan></text>
+      <text class='stat-val' x='0' y='0'>177 <tspan class='stat-label'>commits</tspan></text>
+      <text class='stat-val' x='170' y='0'>4 <tspan class='stat-label'>pull requests</tspan></text>
       
       <text class='stat-val' x='0' y='26'>0 <tspan class='stat-label'>code reviews</tspan></text>
       <text class='stat-val' x='170' y='26'>1 <tspan class='stat-label'>issues</tspan></text>
     </g>
 
     <!-- Footer line -->
-    <text class='footer' x='24' y='188'>146 en repositorios · Activo en ADSO SENA</text>
+    <text class='footer' x='24' y='188'>182 en repositorios · Activo en ADSO SENA</text>
   </g>
 
   <!-- CARD 2: CONSISTENCY -->
@@ -35,7 +35,7 @@
     <rect class='card' x='2' y='2' width='396' height='210'/>
     
     <text class='label' x='24' y='32'>CONSISTENCY</text>
-    <text class='number' x='24' y='76'>1 days</text>
+    <text class='number' x='24' y='76'>2 days</text>
     <text class='subtext' x='24' y='96'>current streak</text>
     <g transform='translate(170, 78)'>
          <rect width='105' height='22' rx='11' fill='#ecfdf5' stroke='#a7f3d0' stroke-width='1'/>
@@ -46,7 +46,7 @@
     <!-- Consistency Stats -->
     <g transform='translate(24, 126)'>
       <text class='stat-val' x='0' y='0'>6 <tspan class='stat-label'>longest in 12 months</tspan></text>
-      <text class='stat-val' x='190' y='0'>32 <tspan class='stat-label'>active days</tspan></text>
+      <text class='stat-val' x='190' y='0'>33 <tspan class='stat-label'>active days</tspan></text>
     </g>
 
     <!-- Mini Sparkline / Activity bar -->
@@ -65,14 +65,14 @@
       <rect x='141' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='152' y='176' width='7' height='9' rx='2' fill='#14b8a6'/>
       <rect x='163' y='167' width='7' height='18' rx='2' fill='#0d9488'/>
-      <rect x='174' y='176' width='7' height='9' rx='2' fill='#14b8a6'/>
+      <rect x='174' y='173' width='7' height='12' rx='2' fill='#0d9488'/>
       <rect x='185' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='196' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
-      <rect x='207' y='164' width='7' height='21' rx='2' fill='#0f766e'/>
-      <rect x='218' y='158' width='7' height='27' rx='2' fill='#0f766e'/>
-      <rect x='229' y='167' width='7' height='18' rx='2' fill='#0d9488'/>
-      <rect x='240' y='170' width='7' height='15' rx='2' fill='#0d9488'/>
-      <rect x='251' y='164' width='7' height='21' rx='2' fill='#0f766e'/>
+      <rect x='207' y='153' width='7' height='32' rx='2' fill='#0f766e'/>
+      <rect x='218' y='153' width='7' height='32' rx='2' fill='#0f766e'/>
+      <rect x='229' y='155' width='7' height='30' rx='2' fill='#0f766e'/>
+      <rect x='240' y='161' width='7' height='24' rx='2' fill='#0f766e'/>
+      <rect x='251' y='153' width='7' height='32' rx='2' fill='#0f766e'/>
       <rect x='262' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='273' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='284' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
@@ -82,7 +82,7 @@
       <rect x='328' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='339' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='350' y='170' width='7' height='15' rx='2' fill='#0d9488'/>
-      <rect x='361' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
+      <rect x='361' y='153' width='7' height='32' rx='2' fill='#0f766e'/>
     </g>
   </g>
 </svg>
