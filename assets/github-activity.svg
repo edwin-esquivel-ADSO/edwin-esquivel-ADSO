@@ -35,7 +35,7 @@
     <rect class='card' x='2' y='2' width='396' height='210'/>
     
     <text class='label' x='24' y='32'>CONSISTENCY</text>
-    <text class='number' x='24' y='76'>2 days</text>
+    <text class='number' x='24' y='76'>0 days</text>
     <text class='subtext' x='24' y='96'>current streak</text>
     <g transform='translate(170, 78)'>
          <rect width='120' height='22' rx='11' fill='#fefce8' stroke='#fde047' stroke-width='1'/>
@@ -52,12 +52,12 @@
     <!-- Mini Sparkline / Activity bar -->
     <g transform='translate(4, 5)'>
       <rect x='20' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
-      <rect x='31' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
+      <rect x='31' y='153' width='7' height='32' rx='2' fill='#0f766e'/>
       <rect x='42' y='153' width='7' height='32' rx='2' fill='#0f766e'/>
-      <rect x='53' y='153' width='7' height='32' rx='2' fill='#0f766e'/>
-      <rect x='64' y='155' width='7' height='30' rx='2' fill='#0f766e'/>
-      <rect x='75' y='161' width='7' height='24' rx='2' fill='#0f766e'/>
-      <rect x='86' y='153' width='7' height='32' rx='2' fill='#0f766e'/>
+      <rect x='53' y='155' width='7' height='30' rx='2' fill='#0f766e'/>
+      <rect x='64' y='161' width='7' height='24' rx='2' fill='#0f766e'/>
+      <rect x='75' y='153' width='7' height='32' rx='2' fill='#0f766e'/>
+      <rect x='86' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='97' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='108' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='119' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
@@ -65,13 +65,13 @@
       <rect x='141' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='152' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='163' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
-      <rect x='174' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
-      <rect x='185' y='170' width='7' height='15' rx='2' fill='#0d9488'/>
-      <rect x='196' y='153' width='7' height='32' rx='2' fill='#0f766e'/>
-      <rect x='207' y='170' width='7' height='15' rx='2' fill='#0d9488'/>
-      <rect x='218' y='173' width='7' height='12' rx='2' fill='#0d9488'/>
-      <rect x='229' y='155' width='7' height='30' rx='2' fill='#0f766e'/>
-      <rect x='240' y='170' width='7' height='15' rx='2' fill='#0d9488'/>
+      <rect x='174' y='170' width='7' height='15' rx='2' fill='#0d9488'/>
+      <rect x='185' y='153' width='7' height='32' rx='2' fill='#0f766e'/>
+      <rect x='196' y='170' width='7' height='15' rx='2' fill='#0d9488'/>
+      <rect x='207' y='173' width='7' height='12' rx='2' fill='#0d9488'/>
+      <rect x='218' y='155' width='7' height='30' rx='2' fill='#0f766e'/>
+      <rect x='229' y='170' width='7' height='15' rx='2' fill='#0d9488'/>
+      <rect x='240' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='251' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='262' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='273' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
@@ -79,9 +79,9 @@
       <rect x='295' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='306' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='317' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
-      <rect x='328' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
-      <rect x='339' y='164' width='7' height='21' rx='2' fill='#0f766e'/>
-      <rect x='350' y='176' width='7' height='9' rx='2' fill='#14b8a6'/>
+      <rect x='328' y='164' width='7' height='21' rx='2' fill='#0f766e'/>
+      <rect x='339' y='176' width='7' height='9' rx='2' fill='#14b8a6'/>
+      <rect x='350' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
       <rect x='361' y='182' width='7' height='3' rx='2' fill='#e2e8f0'/>
     </g>
   </g>
